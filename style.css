@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: black;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box {
+    width: 300px;
+    height: 300px;
+    cursor: pointer;
+    background: crimson;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box span {
+    color: white;
+    font-size: 16px;
+    font-family: sans-serif;
+    opacity: 0;
+    transition: 0.4s all linear;
+}
+.box:hover span {
+    opacity: 1;
+}
+
+.animation {
+    animation: anim 1s forwards;
+}
+
+
+@keyframes anim {
+    /* forme de base */
+    0% {
+     clip-path: polygon(50% 0%, 100% 0, 100% 100%, 50% 100%, 0 100%, 0 0);
+    }
+    50% {
+    clip-path: polygon(50% 0%, 75% 52%, 100% 100%, 50% 100%, 0 100%, 24% 52%);
+    }
+    100% {
+    clip-path: polygon(50% 0%, 75% 52%, 100% 100%, 50% 70%, 0 100%, 24% 52%)
+    }
+
+}

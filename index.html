@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Clip-Path Anim</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.0.4/gsap.min.js"></script>
+    </head>
+    <body>
+
+    <div class="box">
+        <span>Envoyer ?</span>
+    </div>
+
+    <script>
+        const box = document.querySelector('.box');
+
+        box.addEventListener('mouseenter', () => {
+            box.classList = "box animation";
+        })
+
+        box.addEventListener('click', () => {
+            gsap.to(box, {duration: 1, y: -1500, ease: "power4.in"})
+        })
+
+    </script>
+
+</body>
+</html>
